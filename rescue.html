@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rescue robot dispatch | Muhammad Usman</title>
+<meta name="description" content="Our simulator completed all 60 requests in the supplied scenario and all 120 in the stress test, accounting for blocked roads and battery limits.">
+<meta name="theme-color" content="#071321">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="mu.svg" sizes="any">
+<link rel="apple-touch-icon" href="assets/mu-touch.png">
+<link rel="preload" href="assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem('usman-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+
+<meta name="author" content="Muhammad Usman">
+<link rel="canonical" href="https://usmandeve.me/rescue.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://usmandeve.me/rescue.html">
+<meta property="og:site_name" content="Muhammad Usman">
+<meta property="og:title" content="Rescue robot dispatch | Muhammad Usman">
+<meta property="og:description" content="Our simulator completed all 60 requests in the supplied scenario and all 120 in the stress test, accounting for blocked roads and battery limits.">
+<meta property="og:image" content="https://usmandeve.me/assets/usman-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muhammad Usman’s mint and white MU monogram on navy">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rescue robot dispatch | Muhammad Usman">
+<meta name="twitter:description" content="Our simulator completed all 60 requests in the supplied scenario and all 120 in the stress test, accounting for blocked roads and battery limits.">
+<meta name="twitter:image" content="https://usmandeve.me/assets/usman-social.png">
+<meta name="twitter:image:alt" content="Muhammad Usman’s mint and white MU monogram on navy">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://usmandeve.me/rescue.html","name":"Rescue robot dispatch | Muhammad Usman","description":"Our simulator completed all 60 requests in the supplied scenario and all 120 in the stress test, accounting for blocked roads and battery limits.","author":{"@type":"Person","@id":"https://usmandeve.me/#usman","name":"Muhammad Usman","url":"https://usmandeve.me/","sameAs":["https://github.com/muhammad-usman-py","https://www.linkedin.com/in/muhammad-usman-py/"]}}</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="e55a5fb0-a356-4717-ba5d-1d617b0f2d0b"></script>
+</head>
+<body class="study">
+<header><div class="wrap nav"><a href="/" class="brand" aria-label="Muhammad Usman home"><img class="mu-dark" src="mark.svg" width="108" height="100" alt=""><img class="mu-light" src="mark-light.svg" width="108" height="100" alt=""></a><a href="/#projects" class="textlink">← All projects</a></div></header>
+<main><div class="category">Team project · FAST-NUCES</div><h1>Rescue robot dispatch<span>.</span></h1><p class="summary">Our simulator completed all 60 requests in the supplied scenario and all 120 in the stress test, accounting for blocked roads and battery limits.</p>
+<div class="diagram rescue" role="img" aria-label="Supplied simulation completed 60 out of 60 requests in 250 ticks. Stress simulation completed 120 out of 120 requests in 500 ticks."><div aria-hidden="true"><div><b>Supplied scenario</b><strong>60 / 60</strong></div><i></i><div><b>Stress test</b><strong>120 / 120</strong></div><i></i><small>Completed rescue requests</small></div></div>
+<h2>The dispatch problem</h2><p>A nearby robot might have too little charge to reach a rescue site. A road closure can also invalidate a route after dispatch. We simulated both constraints to test how a fleet responds to changing conditions.</p>
+<h2>My contribution</h2><p>I built the initial simulation environment and set up the robots. I worked on route conflicts and the logic for sending a robot to a location based on the available paths, its battery level and whether it was free to take the request.</p><p>Our three-person team used five queues to separate requests by urgency and Dijkstra’s algorithm to find routes.</p>
+<h2>How we tested it</h2><p>The supplied case completed 60 requests in 250 simulation ticks. The stress case doubled both the requests and the time window, completing 120 in 500 ticks. Both runs cleared the queue within their allotted time.</p>
+<p>The team’s verification included 9,506 C++ assertions, 20 regression scenarios and 25 malformed inputs. These figures describe our test cases. Other road networks or battery constraints can still make a rescue impossible.</p>
+<a class="inline source" href="https://github.com/muhammad-usman-py/ai-rescue-robots" target="_blank" rel="noopener">View repository and README ↗</a>
+<div class="end"><a href="/#projects">← All projects</a><a href="/#contact">Get in touch ↗</a></div></main></body></html>

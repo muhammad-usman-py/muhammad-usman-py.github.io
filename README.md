@@ -1,33 +1,20 @@
-# UsmanDev.Tech - Personal Portfolio Website
+# Muhammad Usman · Portfolio
 
-[![Live Website](https://img.shields.io/badge/Website-Live-green)](https://usmandeve.me/)
+[usmandeve.me](https://usmandeve.me/) is my portfolio for data engineering and automation. I study Data Science at FAST-NUCES Islamabad.
 
-## Overview  
-My personal portfolio website showcasing my skills, projects, and contact information. Built with modern web technologies for a responsive and interactive experience.
+## Project notes
 
-## Features  
-- **About Me**: Background and expertise section  
-- **Projects Showcase**: Display of best work with GitHub links  
-- **Contact Section**: Connect via social media or email  
-- **Responsive Design**: Optimized for all devices  
+- [Automated code testing](https://usmandeve.me/dormdata.html) covers the Python workflow I built during my remote internship at DormData.
+- [Banking data pipeline](https://usmandeve.me/banking.html) includes a reproducible SQLite load with a sample CSV, validation checks and tests.
+- [Rescue robot dispatch](https://usmandeve.me/rescue.html) explains how our team handled routes, battery limits and robot availability.
+- [Handwritten digit recognition](https://usmandeve.me/digits.html) covers my neural network implementation in NumPy.
 
-## Technologies Used  
-- **Frontend**: HTML, CSS, JavaScript  
-- **Framework**: Bootstrap  
-- **Icons**: Font Awesome  
-- **Hosting**: GitHub Pages
+## Local preview
 
-## 📢 Connect with Me
+Run `python -m http.server 8000` in the repository root and open [localhost:8000](http://localhost:8000/). The site uses static HTML, CSS and JavaScript. No build step is required.
 
-- **🌐 Portfolio:** [usmandev.tech](https://muhammad-usman-py.github.io/usmandev.tech/)
-- **🐙 GitHub:** [@muhammad-usman-py](https://github.com/muhammad-usman-py)
-- **🔗 LinkedIn:** [@muhammad-usman-py](https://www.linkedin.com/in/muhammad-usman-py/)
-- **📘 Facebook:** [Muhammad Usman](https://web.facebook.com/muhammad.usman.py/)
-- **📸 Instagram:** [@muhammad-usman-py](https://www.instagram.com/muhammad-usman-py/)
+## Publishing
 
-## Installation & Setup  
-To run locally:  
-```bash
-git clone https://github.com/muhammad-usman-py/usmandev.tech.git
-cd usmandev.tech
-open index.html
+GitHub Pages serves the site from this repository. The custom domain is stored in `CNAME`. When adding a page, include its canonical URL in `sitemap.xml` and set its description and social preview in the HTML.
+
+[LinkedIn](https://www.linkedin.com/in/muhammad-usman-py/) · [GitHub](https://github.com/muhammad-usman-py)

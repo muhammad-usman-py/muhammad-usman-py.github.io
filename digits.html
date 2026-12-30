@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handwritten digit recognition | Muhammad Usman</title>
+<meta name="description" content="My NumPy neural network classified 95.58% of 10,000 MNIST test images correctly after 20 training epochs.">
+<meta name="theme-color" content="#071321">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="mu.svg" sizes="any">
+<link rel="apple-touch-icon" href="assets/mu-touch.png">
+<link rel="preload" href="assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem('usman-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+
+<meta name="author" content="Muhammad Usman">
+<link rel="canonical" href="https://usmandeve.me/digits.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://usmandeve.me/digits.html">
+<meta property="og:site_name" content="Muhammad Usman">
+<meta property="og:title" content="Handwritten digit recognition | Muhammad Usman">
+<meta property="og:description" content="My NumPy neural network classified 95.58% of 10,000 MNIST test images correctly after 20 training epochs.">
+<meta property="og:image" content="https://usmandeve.me/assets/usman-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muhammad Usman’s mint and white MU monogram on navy">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Handwritten digit recognition | Muhammad Usman">
+<meta name="twitter:description" content="My NumPy neural network classified 95.58% of 10,000 MNIST test images correctly after 20 training epochs.">
+<meta name="twitter:image" content="https://usmandeve.me/assets/usman-social.png">
+<meta name="twitter:image:alt" content="Muhammad Usman’s mint and white MU monogram on navy">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://usmandeve.me/digits.html","name":"Handwritten digit recognition | Muhammad Usman","description":"My NumPy neural network classified 95.58% of 10,000 MNIST test images correctly after 20 training epochs.","author":{"@type":"Person","@id":"https://usmandeve.me/#usman","name":"Muhammad Usman","url":"https://usmandeve.me/","sameAs":["https://github.com/muhammad-usman-py","https://www.linkedin.com/in/muhammad-usman-py/"]}}</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="e55a5fb0-a356-4717-ba5d-1d617b0f2d0b"></script>
+</head>
+<body class="study">
+<header><div class="wrap nav"><a href="/" class="brand" aria-label="Muhammad Usman home"><img class="mu-dark" src="mark.svg" width="108" height="100" alt=""><img class="mu-light" src="mark-light.svg" width="108" height="100" alt=""></a><a href="/#projects" class="textlink">← All projects</a></div></header>
+<main><div class="category">Machine learning · FAST-NUCES</div><h1>Handwritten digit recognition<span>.</span></h1><p class="summary">My NumPy neural network classified 95.58% of 10,000 MNIST test images correctly after 20 training epochs.</p>
+<div class="diagram loss" role="img" aria-label="Mean squared training loss fell from 0.0296 to 0.0069 over 20 epochs."><div aria-hidden="true"><div><b>Training loss</b><strong>0.0296 → 0.0069</strong></div><svg viewBox="0 0 400 124" preserveAspectRatio="none"><defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#55e4c6" stop-opacity=".42"/><stop offset="1" stop-color="#55e4c6" stop-opacity=".02"/></linearGradient></defs><path stroke="#27425a" d="M10 15H390M10 50H390M10 85H390M10 120H390"/><polygon points="10,120 10,16.40 30,47.20 50,59.80 70,66.45 90,71.70 110,75.55 130,78.35 150,81.15 170,83.25 190,85.00 210,86.75 230,88.15 250,89.20 270,90.60 290,91.65 310,92.70 330,93.40 350,94.45 370,95.15 390,95.85 390,120" fill="url(#area)"/><polyline points="10,16.40 30,47.20 50,59.80 70,66.45 90,71.70 110,75.55 130,78.35 150,81.15 170,83.25 190,85.00 210,86.75 230,88.15 250,89.20 270,90.60 290,91.65 310,92.70 330,93.40 350,94.45 370,95.15 390,95.85" stroke="#59e7c0" stroke-width="3" fill="none"/><circle cx="10" cy="16.4" r="5" fill="#59e7c0"/><circle cx="390" cy="95.85" r="5" fill="#59e7c0"/></svg><div><small>Epoch 1</small><small>Epoch 20</small></div></div></div>
+<h2>From pixels to predictions</h2><p>I wanted to understand what happens inside a neural network during training. I implemented the forward pass, backpropagation and weight updates with NumPy.</p>
+<h2>Network design</h2><p>Each 28 × 28 image becomes 784 inputs. Two hidden layers with 128 and 64 neurons feed ten outputs, one per digit. I used sigmoid activations and mini-batch gradient descent on 60,000 training images.</p>
+<h2>What the notebook shows</h2><p>Mean squared training loss fell from 0.0296 in the first epoch to 0.0069 in the twentieth. On the separate 10,000-image test set, the network reached 95.58% accuracy.</p>
+<a class="inline" href="https://github.com/muhammad-usman-py/mvc-mlp-25i2583/blob/main/src/mlp_implementation.ipynb" rel="noopener" target="_blank">See the notebook and saved outputs ↗</a><a class="inline source" href="https://github.com/muhammad-usman-py/mvc-mlp-25i2583" target="_blank" rel="noopener">View repository and README ↗</a>
+<div class="end"><a href="/#projects">← All projects</a><a href="/#contact">Get in touch ↗</a></div></main></body></html>

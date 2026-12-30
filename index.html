@@ -1,802 +1,110 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>Muhammad Usman | Data Science & Software Development
-        Portfolio</title>
-    <meta name="title" content="Muhammad Usman | Data Science & Software Development Portfolio">
-    <meta name="description"
-        content="Portfolio of Muhammad Usman, a Data Science student at FAST NUCES Islamabad. Showcasing programming projects in C++ and Python, including an interactive SFML Train Simulator and game development.">
-    <meta name="keywords"
-        content="Muhammad Usman, Data Science, FAST NUCES, C++ Developer, Python, SFML, Train Simulation Game, Flappy Bird clone, Islamabad, Software Engineering Portfolio">
-    <meta name="author" content="Muhammad Usman">
-    <link rel="canonical" href="https://usmandeve.me/">
-
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://usmandeve.me/">
-    <meta property="og:title" content="Muhammad Usman | Data Science & Software Development Portfolio">
-    <meta property="og:description"
-        content="Explore my Data Science and programming projects, from interactive C++ SFML simulations to Python applications.">
-    <meta property="og:image" content="https://usmandeve.me/assets/img/portfolio.png">
-
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://usmandeve.me/">
-    <meta property="twitter:title" content="Muhammad Usman | Data Science & Software Development Portfolio">
-    <meta property="twitter:description"
-        content="Explore my Data Science and programming projects, from interactive C++ SFML simulations to Python applications.">
-    <meta property="twitter:image" content="https://usmandeve.me/assets/img/portfolio.png">
-    
-    <link rel="preconnect" href="https://unicons.iconscout.com" crossorigin>
-    <link rel="preconnect" href="https://kit.fontawesome.com" crossorigin>
-    
-    <link rel="stylesheet" href="assets/swiper-bundle.min.css" />
-    <link rel="stylesheet" href="assets/newcss.css" />
-    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css" />
-    <link rel="icon" type="image/png" href="assets/img/fav.png">
-    <script defer src="https://cloud.umami.is/script.js" data-website-id="e55a5fb0-a356-4717-ba5d-1d617b0f2d0b"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Usman | Data Engineering &amp; Automation</title>
+<meta name="description" content="Muhammad Usman, a data science student at FAST-NUCES Islamabad. Explore my work with Python, SQL, ETL pipelines and automated testing.">
+<meta name="theme-color" content="#071321">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="mu.svg" sizes="any">
+<link rel="apple-touch-icon" href="assets/mu-touch.png">
+<link rel="preload" href="assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem('usman-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+<script src="portfolio.js" defer></script>
+<meta name="author" content="Muhammad Usman">
+<link rel="canonical" href="https://usmandeve.me/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://usmandeve.me/">
+<meta property="og:site_name" content="Muhammad Usman">
+<meta property="og:title" content="Muhammad Usman | Data Engineering &amp; Automation">
+<meta property="og:description" content="Muhammad Usman, a data science student at FAST-NUCES Islamabad. Explore my work with Python, SQL, ETL pipelines and automated testing.">
+<meta property="og:image" content="https://usmandeve.me/assets/usman-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muhammad Usman’s mint and white MU monogram on navy">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Muhammad Usman | Data Engineering &amp; Automation">
+<meta name="twitter:description" content="Muhammad Usman, a data science student at FAST-NUCES Islamabad. Explore my work with Python, SQL, ETL pipelines and automated testing.">
+<meta name="twitter:image" content="https://usmandeve.me/assets/usman-social.png">
+<meta name="twitter:image:alt" content="Muhammad Usman’s mint and white MU monogram on navy">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://usmandeve.me/","name":"Muhammad Usman | Data Engineering & Automation","description":"Muhammad Usman, a data science student at FAST-NUCES Islamabad. Explore my work with Python, SQL, ETL pipelines and automated testing.","mainEntity":{"@type":"Person","@id":"https://usmandeve.me/#usman","name":"Muhammad Usman","url":"https://usmandeve.me/","sameAs":["https://github.com/muhammad-usman-py","https://www.linkedin.com/in/muhammad-usman-py/"]}}</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="e55a5fb0-a356-4717-ba5d-1d617b0f2d0b"></script>
 </head>
-
-<body oncontextmenu="return false">
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="#" class="nav__logo">MUHAMMAD USMAN</a>
-            <div class="nav__menu" id="nav-menu">
-                <ul class="nav__list grid">
-                    <li class="nav__item">
-                        <a href="#home" class="nav__link active-link">
-                            <i class="uil uil-estate nav__icon"></i>Home
-                        </a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#about" class="nav__link">
-                            <i class="uil uil-user nav__icon"></i>About
-                        </a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#skills" class="nav__link">
-                            <i class="uil uil-file-alt nav__icon"></i>Skills
-                        </a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#qualification" class="nav__link">
-                            <i class="uil uil-briefcase-alt nav__icon"></i>Qualification
-                        </a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#portfolio" class="nav__link">
-                            <i class="uil uil-scenery nav__icon"></i>Projects
-                        </a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#contact" class="nav__link">
-                            <i class="uil uil-message nav__icon"></i>Contact-Me
-                        </a>
-                    </li>
-                </ul>
-                <i class="uil uil-times nav__close" id="nav-close"></i>
-            </div>
-            <div class="nav__btns">
-                <!-- Theme change button -->
-                <i class="uil uil-moon change-theme" id="theme-button"></i>
-
-                <div class="nav__toggle" id="nav-toggle">
-                    <i class="uil uil-apps"></i>
-                </div>
-            </div>
-        </nav>
-    </header>
-    <!-- main-->
-
-    <main class="main">
-        <!--========================= Home =====================-->
-
-        <section class="home section" id="home">
-            <div class="home__container container grid">
-                <div class="home__content grid">
-                    <div class="home__social">
-                        <a href="https://www.linkedin.com/in/muhammad-usman-py/" target="_blank"
-                            class="home__social-icon" aria-label="GitHub Profile"> 
-                            <i class="uil uil-linkedin-alt home__icon"></i>
-                        </a>
-                        <a href="https://github.com/muhammad-usman-py" target="_blank" class="home__social-icon" aria-label="GitHub Profile">
-                            <i class="uil uil-github-alt home__icon"></i>
-                        </a>
-
-                        <a href="https://www.facebook.com/muhammad.usman.py/" target="_blank" class="home__social-icon" aria-label="GitHub Profile">
-                            <i class="uil uil-facebook-f home__icon"></i>
-                        </a>
-
-                        <a href="https://www.instagram.com/muhmmad.usman.tech/" target="_blank"
-                            class="home__social-icon" aria-label="GitHub Profile">
-                            <i class="uil uil-instagram home__icon"></i>
-                        </a>
-                        <a href="https://x.com/usjutt07" target="_blank" class="home__social-icon" aria-label="GitHub Profile">
-                            <i class="uil uil-twitter-alt home__icon"></i>
-                        </a>
-
-                   </div>
-                    <div class="home__img">
-                        <svg class="home__blob" viewBox="0 0 200 187" xmlns="http://www.w3.org/2000/svg"
-                            xmlns:xlink="http://www.w3.org/1999/xlink">
-                            <mask id="mask0" mask-type="alpha">
-                                <path d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 165.547 
-                      130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 129.362C2.45775 
-                      97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 -0.149132 97.9666 
-                      0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z" />
-                            </mask>
-                            <g mask="url(#mask0)">
-                                <path d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 
-                      165.547 130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 
-                      129.362C2.45775 97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 
-                     -0.149132 97.9666 0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z" />
-                                <image class="home__blob-img" x="-79" y="-46" xlink:href="assets/img/profile.jpg" />
-                            </g>
-                        </svg>
-                    </div>
-                    <div class="home__data">
-                        <h1 class="home__title">Muhammad Usman | Data
-                            Science & Python Developer</h1>
-                        <h2 class="home__subtitle">
-                            BS Data Science Student at FAST NUCES
-                        </h2>
-                        <p class="home__description">
-                            Currently a <strong>BS Data Science</strong>
-                            student at
-                            <strong>FAST-NUCES Islamabad</strong>, exploring
-                            Python, data analysis,
-                            and the fundamentals of machine learning.
-                        </p>
-
-                        <a href="#contact" class="button button--flex">
-                            Contact me<i class="uil uil-message button__icon"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="home__scroll">
-                    <a href="#about" class="home__scroll-button button--flex">
-                        <i class="uil uil-mouse-alt home__scroll-mouse"></i>
-                        <span class="home__scroll-name">Scroll down</span>
-                        <i class="uil uil-arrow-down home__scroll-arrow"></i>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!--======================= About========================-->
-
-        <section class="about section" id="about">
-            <h2 class="section__title">About Me</h2>
-            <span class="section__subtitle">Turning Ideas into Code & Data
-                into Insights</span>
-
-            <div class="about__container container grid">
-                <img src="assets/img/profile_2.jpeg" alt="Muhammad Usman - Data Science Student at FAST NUCES" class="about__img" width="300" height="450" />
-
-                <div class="about__data">
-                    <p class="about__description">
-                        Hello! I'm Muhammad Usman, a passionate student
-                        currently exploring the world of programming
-                        through Python and C. I'm learning step by step,
-                        building small personal projects, and applying
-                        concepts related to data science and Machine
-                        Learning. I aim to grow in the field of Data science
-                        and machine
-                        learning and enjoy experimenting with real-world
-                        challenges. Open to learning, collaboration,
-                        and continuous improvement
-                    </p>
-
-                    <div class="about__info">
-                        <div>
-                            <span class="about__info-title">3.31</span>
-                            <span class="about__info-name">Aggregate
-                                <br />CGPA</span>
-                        </div>
-
-                        <div>
-                            <span class="about__info-title">11+</span>
-                            <span class="about__info-name">
-                                Projects</span>
-                        </div>
-
-                        <div>
-                            <span class="about__info-title">01+</span>
-                            <span class="about__info-name">Months
-                                <br />experience</span>
-                        </div>
-                    </div>
-
-                    <div class="about__buttons">
-                        <a download href="assets/Muhammad_Usman_CV.pdf" class="button button--flex">
-                            Download CV<i class="fas fa-download button__icon"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!--===================== SKILLS =====================-->
-
-        <section class="skills section" id="skills">
-            <h2 class="section__title">Skills</h2>
-            <span class="section__subtitle">My technical level</span>
-
-            <div class="skills__container container grid">
-                <div>
-                    <!--==================== Skill 1 =================-->
-                    <div class="skills__content skills__open">
-                        <div class="skills__header">
-                            <i class="fas fa-pencil-ruler skills__icon"></i>
-
-                            <div>
-                                <h3 class="skills__title">Programming
-                                    Languages</h3>
-                            </div>
-
-                            <i class="uil uil-angle-down skills__arrow"></i>
-                        </div>
-
-                        <div class="skills__list grid">
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">Python</h3>
-                                </div>
-
-                            </div>
-
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">C</h3>
-                                </div>
-
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">C++</h3>
-                                </div>
-
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">HTML5</h3>
-                                </div>
-
-                            </div>
-
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">CSS</h3>
-                                </div>
-
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <!--==================== Skill 2 =================-->
-                    <div class="skills__content skills__close">
-                        <div class="skills__header">
-                            <i class="fas fa-code skills__icon"></i>
-
-                            <div>
-                                <h3 class="skills__title">IT Constructs</h3>
-                            </div>
-
-                            <i class="uil uil-angle-down skills__arrow"></i>
-                        </div>
-
-                        <div class="skills__list grid">
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">DBMS</h3>
-                                </div>
-
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">DS &
-                                        Algorithms</h3>
-                                </div>
-
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">OOP</h3>
-                                </div>
-
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div>
-                    <!--==================== Skill 3 =================-->
-                    <div class="skills__content skills__close">
-                        <div class="skills__header">
-                            <i class="fas fa-swatchbook skills__icon"></i>
-                            <div>
-                                <h3 class="skills__title">Technologies</h3>
-                            </div>
-
-                            <i class="uil uil-angle-down skills__arrow"></i>
-                        </div>
-
-                        <div class="skills__list grid">
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">GitHub</h3>
-                                </div>
-
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__titles">
-                                    <h3 class="skills__name">SFML</h3>
-                                </div>
-
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!--==================== Qualifications ==================-->
-
-        <section class="qualification__section service__section" id="qualification">
-            <h2 class="section__title">Qualification</h2>
-            <span class="section__subtitle">My personal journey</span>
-
-            <div class="qualification__container container grid services__container">
-                <div class="qualification__tabs">
-                    <div class="qualification__button button--flex qualification__active" data-target="#education">
-                        <i class="uil uil-graduation-cap qualification__icon"></i>
-                        Education
-                    </div>
-                </div>
-
-                <div class="qualification__sections">
-
-                    <!--====== Qualification Content 1 ======-->
-                    <section id="education" class="education-section">
-                        <div class="qualification__content qualifiation__active services__content" data-content
-                            id="education">
-
-                            <!--====== Qualification 2 ======-->
-                            <div class="qualification__data">
-                                <div></div>
-                                <div>
-                                    <span class="qualification__rounder"></span>
-                                    <span class="qualification__line"></span>
-                                </div>
-                                <div>
-                                    <h3 class="qualification__title">Matric</h3>
-                                    <span class="qualification__subtitle">National
-                                        College Of Science (NCS) <br />Pre
-                                        College</span>
-                                    <div class="qualification__calender">
-                                        <i class="uil uil-calendar-alt"></i>
-                                        2021 - 2023
-                                    </div>
-                                    <span class="button button--flex button--small button--link services__button">View
-                                        More
-                                        <i class="uil uil-arrow-right button__icon"></i>
-                                    </span>
-                                </div>
-                            </div>
-
-                            <!-- Matric Modal -->
-                            <div class="services__modal">
-                                <div class="services__modal-content">
-                                    <h4 class="services__modal-title">Matric
-                                        Summary :</h4>
-                                    <i class="uil uil-times services__modal-close"></i>
-                                    <ul class="services__modal-services grid">
-                                        <li class="services__modal-service"><i
-                                                class="uil uil-check-circle services__moda-icon"></i>
-                                            <p>Subjects studied:<br>Physics,
-                                                Chemistry, Maths, Biology,
-                                                English</p>
-                                        </li>
-                                        <li class="services__modal-service"><i
-                                                class="uil uil-check-circle services__moda-icon"></i>
-                                            <p>Scored 94.18%</p>
-                                        </li>
-                                    </ul>
-                                </div>
-                            </div>
-
-                            <!--====== Qualification 3 ======-->
-                            <div class="qualification__data">
-                                <div>
-                                    <h3 class="qualification__title">Inter</h3>
-                                    <span class="qualification__subtitle">Punjab
-                                        Group of Colleges (PGC),
-                                        Dunyapur</span>
-                                    <div class="qualification__calender">
-                                        <i class="uil uil-calendar-alt"></i>
-                                        2023 - 2025
-                                    </div>
-                                    <span class="button button--flex button--small button--link services__button">View
-                                        More
-                                        <i class="uil uil-arrow-right button__icon"></i>
-                                    </span>
-                                </div>
-                                <div>
-                                    <span class="qualification__rounder"></span>
-                                    <span class="qualification__line"></span>
-                                </div>
-                            </div>
-
-                            <!-- Inter College Modal -->
-                            <div class="services__modal">
-                                <div class="services__modal-content">
-                                    <h4 class="services__modal-title">College
-                                        Summary :</h4>
-                                    <i class="uil uil-times services__modal-close"></i>
-                                    <ul class="services__modal-services grid">
-                                        <li class="services__modal-service"><i
-                                                class="uil uil-check-circle services__modal-icon"></i>
-                                            <p>
-                                                studied core subjects of
-                                                Computer Science,
-                                                Maths, and Physics
-                                            </p>
-                                        </li>
-                                        <li class="services__modal-service"><i
-                                                class="uil uil-check-circle services__modal-icon"></i>
-                                            <p>Scored an aggregate of
-                                                88.5%</p>
-                                        </li>
-                                        <li class="services__modal-service"><i
-                                                class="uil uil-check-circle services__modal-icon"></i>
-                                            <p>Class coordinator.</p>
-                                        </li>
-                                    </ul>
-                                </div>
-                            </div>
-
-                            <!--====== Qualification 4 ======-->
-                            <div class="qualification__data">
-                                <div></div>
-                                <div>
-                                    <span class="qualification__rounder"></span>
-                                </div>
-                                <div>
-                                    <h3 class="qualification__title">BS Data
-                                        Science</h3>
-                                    <span class="qualification__subtitle">National
-                                        University of Computer and Emerging
-                                        Sciences<br />Fast-NUCES</span>
-                                    <div class="qualification__calender">
-                                        <i class="uil uil-calendar-alt"></i>
-                                        Aug, 2025 - Currently enrolled
-                                    </div>
-                                    <span class="button button--flex button--small button--link services__button">View
-                                        More
-                                        <i class="uil uil-arrow-right button__icon"></i>
-                                    </span>
-                                </div>
-                            </div>
-
-                            <!-- BS Data Science Modal -->
-                            <div class="services__modal">
-                                <div class="services__modal-content">
-                                    <h4 class="services__modal-title">BS DS
-                                        :</h4>
-                                    <i class="uil uil-times services__modal-close"></i>
-                                    <ul class="services__modal-services grid">
-                                        <li class="services__modal-service"><i
-                                                class="uil uil-check-circle services__moda-icon"></i>
-                                            <p>Subjects to be
-                                                studied:<br>Programming
-                                                Fundamentals, OOP, DLD, LLM,
-                                                Machine
-                                                Learning, NLP, Artificial
-                                                Intelligence
-                                            </p>
-                                        </li>
-                                        <li class="services__modal-service"><i
-                                                class="uil uil-check-circle services__moda-icon"></i>
-                                            <p>CGPA: 3.31</p>
-                                        </li>
-                                    </ul>
-                                </div>
-                            </div>
-                    </section>
-                </div>
-            </div>
-        </section>
-
-        <!--=================== Portfolio ===================-->
-        <section class="portfolio section" id="portfolio">
-            <h2 class="section__title">Featured C++ & Python
-                Projects</h2>
-            <span class="section__subtitle">Most recent work</span>
-
-            <div class="portfolio__container container swiper-container">
-                <div class="swiper-wrapper">
-                    <!-- ------------------------portfollio 1-------------------- -->
-                    <div class="portfolio__content grid swiper-slide">
-                        <img src="assets/img/image.png"
-                            alt="Preview of Secret Message Encoder and Decoder web tool" class="portfolio__img" loading="lazy" width="310" height="156"/>
-
-                        <div class="portfolio__data">
-                            <h3 class="portfolio__title">
-                                Secret Message Encoder & Decoder
-                            </h3>
-                            <p class="portfolio__description">
-                                A simple web-based tool to encode and
-                                decode secret messages using a unique
-                                pattern.
-                                This project allows users to securely
-                                send messages by transforming text into
-                                an
-                                unreadable format, which can be decoded
-                                only using this tool.
-                            </p>
-                            <a href="https://github.com/muhammad-usman-py/Secret-Message-Encoder-Decoder"
-                                class="button button--flex button--small portfolio__button">
-                                GitHub Repository
-                                <i class="uil uil-external-link-alt button__icon"></i>
-                            </a>
-                            <a href="https://muhammad-usman-py.github.io/Secret-Message-Encoder-Decoder/"
-                                class="button button--flex button--small portfolio__button">
-                                See Live
-                                <i class="uil uil-external-link-alt button__icon"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <!-- ------------------------portfollio 2-------------------- -->
-
-                    <div class="portfolio__content grid swiper-slide">
-                        <img src="assets/img/studenttechhub.png" alt="Student Tech Hub community website interface"
-                            class="portfolio__img" loading="lazy" width="310" height="156"/>
-
-                        <div class="portfolio__data">
-                            <h3 class="portfolio__title">
-                                Student Tech Hub Website
-                            </h3>
-                            <p class="portfolio__description">
-                                Student Tech Hub is a community-based
-                                website created to connect students who
-                                are
-                                interested in technology.
-                                It provides a central place where
-                                students can stay updated with tech
-                                news, discover
-                                events, explore resources, and connect
-                                with others in the tech community.
-
-                                This project was developed for IICT Fall
-                                2025 at the National University of
-                                Computer &
-                                Emerging Sciences using only HTML and
-                                CSS.
-                            </p>
-                            <a href="https://github.com/muhammad-usman-py/Student-tech-Hub"
-                                class="button button--flex button--small portfolio__button">
-                                GitHub Repository
-                                <i class="uil uil-external-link-alt button__icon"></i>
-                            </a>
-                            <a href="https://muhammad-usman-py.github.io/Student-tech-Hub/"
-                                class="button button--flex button--small portfolio__button">
-                                See Live
-                                <i class="uil uil-external-link-alt button__icon"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- ------------------------portfollio 3-------------------- -->
-                    <div class="portfolio__content grid swiper-slide">
-                        <img src="assets/img/autheticator.png" alt="Python User Authentication System terminal output"
-                            class="portfolio__img" loading="lazy" width="310" height="156"/>
-
-                        <div class="portfolio__data">
-                            <h3 class="portfolio__title">Python User
-                                Authentication System</h3>
-                            <p class="portfolio__description">
-                                This project demonstrates a simple
-                                command-line user authentication system
-                                in Python, featuring user registration,
-                                password management, and access control
-                                using decorators.
-                            </p>
-                            <a href="https://github.com/muhammad-usman-py/login-authentication"
-                                class="button button--flex button--small portfolio__button">
-                                GitHub Repository
-                                <i class="uil uil-external-link-alt button__icon"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <!-- ------------------------portfollio 4-------------------- -->
-                    <div class="portfolio__content grid swiper-slide">
-                        <img src="assets/img/image.png" alt="Flappy Bird clone gameplay built with C++ and SFML"
-                            class="portfolio__img" loading="lazy" width="310" height="156"/>
-
-                        <div class="portfolio__data">
-                            <h3 class="portfolio__title">Flappy Bird
-                                (SFML, C++)</h3>
-                            <p class="portfolio__description">
-                                This project is a desktop Flappy Bird
-                                game built in C++ using SFML. The game
-                                includes smooth bird physics, moving
-                                pipe obstacles, live score tracking, and
-                                a persistent leaderboard.
-                            </p>
-                            <a href="https://github.com/muhammad-usman-py/Flappy-Bird-CPP"
-                                class="button button--flex button--small portfolio__button">
-                                GitHub Repository
-                                <i class="uil uil-external-link-alt button__icon"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- ------------------------portfollio 5-------------------- -->
-                    <div class="portfolio__content grid swiper-slide">
-                        <video class="portfolio__img" controls preload="none" poster="assets/img/switchback.png">
-                            <source src="assets/img/gamevideo.mp4" type="video/mp4">
-                        </video>
-                        <!-- <img src="assets/img/switchback.png" class="portfolio__img" /> -->
-
-                        <div class="portfolio__data">
-                            <h3 class="portfolio__title">Switchback
-                                Rails - Railway Simulation Game</h3>
-                            <p class="portfolio__description">
-                                A deterministic railway simulation
-                                implementing deferred switch mechanics,
-                                dynamic train scheduling, and collision
-                                detection.
-                            </p>
-                            <a href="https://github.com/muhammad-usman-py/PF-Project-SwitchbackRails-25i2583-25i2617"
-                                class="button button--flex button--small portfolio__button">
-                                GitHub Repository
-                                <i class="uil uil-external-link-alt button__icon"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- add arrows -->
-                <div class="swiper-button-next">
-                    <i class="uil uil-angle-right-b swiper-portfolio-icon"></i>
-                </div>
-                <div class="swiper-button-prev">
-                    <i class="uil uil-angle-left-b swiper-portfolio-icon"></i>
-                </div>
-                <!-- add pagination -->
-                <div class="swiper-pagination"></div>
-            </div>
-        </section>
-
-        <!--===================== Contact Me =====================-->
-
-        <section class="contact section" id="contact">
-            <h2 class="section__title">Contact Me</h2>
-            <span class="section__subtitle">Get in touch</span>
-
-            <div class="contact__container container grid">
-                <div>
-                    <div class="contact__information">
-                        <i class="uil uil-calling contact__icon"></i>
-                        <div>
-                            <h3 class="contact__title">Phone</h3>
-                            <span class="contact__subtitle">
-                                <a href="tel:+923114155423">+92 311
-                                    4155423</a>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="contact__information">
-                        <i class="uil uil-envelope-minus contact__icon"></i>
-                        <div>
-                            <h3 class="contact__title">Email</h3>
-                            <span class="contact__subtitle">usman.akbar.isb@gmail.com</span>
-                        </div>
-                    </div>
-
-                    <div class="contact__information">
-                        <i class="uil uil-map-marker contact__icon"></i>
-                        <div>
-                            <h3 class="contact__title">Location</h3>
-                            <span class="contact__subtitle">Islamabad,Pakistan
-                            </span>
-                        </div>
-                    </div>
-                </div>
-
-                <form action class="contact__form grid">
-                    <div class="contact__inputs grid">
-                        <div class="contact__content">
-                            <label for="name" class="content__label">Name</label>
-                            <input type="text" id="name" class="contact__input" />
-                        </div>
-
-                        <div class="contact__content">
-                            <label for="email" class="content__label">Email</label>
-                            <input type="email" id="email" class="contact__input" />
-                        </div>
-                    </div>
-
-                    <div class="contact__content">
-                        <label for="message" class="content__label">Message</label>
-                        <textarea name="message" id="message" cols="0" rows="7" class="contact__input"></textarea>
-                    </div>
-
-                    <div>
-                        <a href=" mailto: usman.akbar.isb@gmail.com?subject=Testing out mailto! &body=This is only a test!"
-                            class="button button--flex">
-                            Send Message
-                            <i class="uil uil-message button__icon"></i>
-                        </a>
-                    </div>
-                </form>
-            </div>
-
-        </section>
-
-        <!--================== Footer ===============-->
-        <footer class="footer">
-            <div class="footer__bg">
-                <div class="footer__container container grid">
-                    <div>
-                        <h1 class="footer__title">Muhammad Usman</h1>
-                        <span class="footer__subtitle">Data
-                            Scientist</span>
-                    </div>
-
-                    <ul class="footer__links">
-                        <li>
-                            <a href="#qualification" class="footer__link">Qualification</a>
-                        </li>
-                        <li>
-                            <a href="#portfolio" class="footer__link">Portfolio</a>
-                        </li>
-                        <li>
-                            <a href="#contact" class="footer__link">ContactMe</a>
-                        </li>
-                    </ul>
-
-                    <div class="footer__socials">
-
-                        <a href="https://www.linkedin.com/in/muhammad-usman-py/" target="_blank" class="footer__social">
-                            <i class="uil uil-linkedin-alt home__icon"></i>
-                        </a>
-
-                        <a href="https://github.com/muhammad-usman-py" target="_blank" class="footer__social">
-                            <i class="uil uil-github-alt home__icon"></i>
-                        </a>
-
-                        <a href="https://www.instagram.com/muhmmad.usman.tech/" class="footer__social" target="__blank">
-                            <i class="uil uil-instagram-alt"></i>
-                        </a>
-
-                    </div>
-                </div>
-
-                <p class="footer__copy">&#169; Usman. All right
-                    reserved</p>
-            </div>
-        </footer>
-
-        <!--================== SCROLL TOP ==================-->
-        <a href="#" class="scrollup" id="scroll-up">
-            <i class="uil uil-arrow-up scrollup__icon"></i>
-        </a>
-
-        <script type="text/javascript" src="assets/swiper-bundle.min.js"></script>
-        <script src="https://kit.fontawesome.com/2205d59d52.js" crossorigin="anonymous"></script>
-        <script src="assets/ptj.js"></script>
-
-    </main>
-
-</body>
-
-</html>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header>
+<div class="wrap nav">
+<a href="#home" class="brand" aria-label="Muhammad Usman home"><img class="mu-dark" src="mark.svg" width="108" height="100" alt=""><img class="mu-light" src="mark-light.svg" width="108" height="100" alt=""></a>
+<nav aria-label="Portfolio" id="links"><a href="#home" aria-current="location">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+<div class="actions"><button type="button" id="theme" class="iconbtn" aria-label="Use light theme"><span data-icon="sun"></span></button>
+<a href="#contact" class="contact-btn"><span data-icon="mail"></span>Get in touch</a>
+<button type="button" id="menu" class="iconbtn" aria-controls="links" aria-label="Open navigation" aria-expanded="false"><span data-icon="menu"></span></button></div>
+</div>
+</header>
+<main id="main">
+<section id="home" aria-label="Introduction">
+<div class="hero-art" aria-hidden="true"><canvas id="waves"></canvas></div>
+<div class="wrap hero">
+<div class="intro">
+<div class="availability"><i></i>Open to remote internships</div>
+<h1>Muhammad Usman<span>.</span></h1>
+<p class="role">Data Engineering &amp; Automation</p>
+<p class="lead">I use Python and SQL to check data and automate reports. I study Data Science at FAST-NUCES Islamabad.</p>
+<div class="buttons"><a class="btn primary" href="#projects">View projects</a><a class="btn secondary" href="assets/Muhammad-Usman-CV.pdf" download><span data-icon="download"></span>Download CV</a></div>
+<div class="socials"><a href="https://github.com/muhammad-usman-py" aria-label="GitHub profile" target="_blank" rel="noopener" data-icon="github"></a><a href="https://www.linkedin.com/in/muhammad-usman-py/" aria-label="LinkedIn profile" target="_blank" rel="noopener" data-icon="linkedin"></a><a href="mailto:usman.akbar.isb@gmail.com" aria-label="Email Muhammad Usman" data-icon="mail"></a><span class="bar"></span><span class="location"><span data-icon="pin"></span>Islamabad, Pakistan</span></div>
+</div>
+<div class="portrait"><img src="assets/headshot.webp" width="1535" height="1536" alt="Muhammad Usman" fetchpriority="high"></div>
+</div>
+</section>
+<section id="projects" class="section work">
+<div class="wrap">
+<div class="section-head"><h2>Selected projects<span>.</span></h2><a href="https://github.com/muhammad-usman-py?tab=repositories" target="_blank" rel="noopener" class="textlink" aria-label="All GitHub repositories"><span data-icon="github"></span><span class="git-title">All repositories</span></a></div>
+<div class="cards">
+<article class="project" id="card-dormdata"><div class="diagram flow" role="img" aria-label="Firestore coding problems pass to DeepSeek on Azure, then to compilation and automated tests, then to a daily quality report."><div aria-hidden="true"><div class="step"><i><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><ellipse cx="12" cy="5" rx="8.5" ry="3"/><path d="M3.5 5v14a8.5 3 0 0 0 17 0V5M3.5 12a8.5 3 0 0 0 17 0"/></svg></i><strong>Firestore</strong><small>Problems</small></div><div class="step"><i><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 3l-4 18"/></svg></i><strong>DeepSeek</strong><small>Azure</small></div><div class="step"><i><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="4" y="4" width="16" height="17" rx="3"/><rect x="9" y="2" width="6" height="4" rx="1" fill="var(--canvas)"/><path d="m8 13 3 3 5-6"/></svg></i><strong>Tests</strong><small>Compile & run</small></div><div class="step"><i><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 21V3h10l4 4v14zM14 3v5h5M8.5 17v-3m3.5 3V9m3.5 8v-5"/></svg></i><strong>Report</strong><small>Daily</small></div></div></div>
+<div class="card-text"><div class="category">DormData · Remote internship</div><h3>Automated code testing</h3><p>I built a Python pipeline that checked AI-generated solutions against test cases and produced a daily quality report.</p>
+<div class="tags"><span>Python</span><span>Firestore</span><span>Azure</span></div><a class="detail" href="dormdata.html" aria-label="View project — Automated code testing">View project <span aria-hidden="true">↗</span></a></div></article>
+<article class="project" id="card-banking"><div class="diagram bank" role="img" aria-label="Source ranks 95 to 98, with rank 97 flagged because its assets of 313.47 billion USD exceed rank 96 at 312.67 billion."><div aria-hidden="true"><table><thead><tr><th>Rank</th><th>Bank</th><th>USD bn</th></tr></thead><tbody><tr><td>95</td><td>Qatar National Bank</td><td>323.56</td></tr><tr><td>96</td><td>National Bank of Canada</td><td>312.67</td></tr><tr class="flag"><td>97</td><td>Macquarie Group</td><td>↑ 313.47</td></tr><tr><td>98</td><td>Nationwide Building Society</td><td>311.93</td></tr></tbody></table></div></div>
+<div class="card-text"><div class="category">IBM coursework · Portfolio extension</div><h3>Banking data pipeline</h3><p>A check across 100 banks caught one ranking discrepancy in the source data. The pipeline preserves the original ranks and flags the row for review.</p>
+<div class="tags"><span>Python</span><span>SQLite</span><span>ETL</span></div><a class="detail" href="banking.html" aria-label="View project — Banking data pipeline">View project <span aria-hidden="true">↗</span></a></div></article>
+<article class="project" id="card-rescue"><div class="diagram rescue" role="img" aria-label="Supplied simulation completed 60 out of 60 requests in 250 ticks. Stress simulation completed 120 out of 120 requests in 500 ticks."><div aria-hidden="true"><div><b>Supplied scenario</b><strong>60 / 60</strong></div><i></i><div><b>Stress test</b><strong>120 / 120</strong></div><i></i><small>Completed rescue requests</small></div></div>
+<div class="card-text"><div class="category">Team project · FAST-NUCES</div><h3>Rescue robot dispatch</h3><p>Our simulator completed all 60 requests in the supplied scenario and all 120 in the stress test, accounting for blocked roads and battery limits.</p>
+<div class="tags"><span>C++17</span><span>Graphs</span><span>Dijkstra</span></div><a class="detail" href="rescue.html" aria-label="View project — Rescue robot dispatch">View project <span aria-hidden="true">↗</span></a></div></article>
+<article class="project" id="card-digits"><div class="diagram loss" role="img" aria-label="Mean squared training loss fell from 0.0296 to 0.0069 over 20 epochs."><div aria-hidden="true"><div><b>Training loss</b><strong>0.0296 → 0.0069</strong></div><svg viewBox="0 0 400 124" preserveAspectRatio="none"><defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#55e4c6" stop-opacity=".42"/><stop offset="1" stop-color="#55e4c6" stop-opacity=".02"/></linearGradient></defs><path stroke="#27425a" d="M10 15H390M10 50H390M10 85H390M10 120H390"/><polygon points="10,120 10,16.40 30,47.20 50,59.80 70,66.45 90,71.70 110,75.55 130,78.35 150,81.15 170,83.25 190,85.00 210,86.75 230,88.15 250,89.20 270,90.60 290,91.65 310,92.70 330,93.40 350,94.45 370,95.15 390,95.85 390,120" fill="url(#area)"/><polyline points="10,16.40 30,47.20 50,59.80 70,66.45 90,71.70 110,75.55 130,78.35 150,81.15 170,83.25 190,85.00 210,86.75 230,88.15 250,89.20 270,90.60 290,91.65 310,92.70 330,93.40 350,94.45 370,95.15 390,95.85" stroke="#59e7c0" stroke-width="3" fill="none"/><circle cx="10" cy="16.4" r="5" fill="#59e7c0"/><circle cx="390" cy="95.85" r="5" fill="#59e7c0"/></svg><div><small>Epoch 1</small><small>Epoch 20</small></div></div></div>
+<div class="card-text"><div class="category">Machine learning · FAST-NUCES</div><h3>Handwritten digit recognition</h3><p>My NumPy neural network classified 95.58% of 10,000 MNIST test images correctly after 20 training epochs.</p>
+<div class="tags"><span>Python</span><span>NumPy</span><span>MNIST</span></div><a class="detail" href="digits.html" aria-label="View project — Handwritten digit recognition">View project <span aria-hidden="true">↗</span></a></div></article>
+</div></div></section>
+<section class="section" id="experience">
+<div class="wrap split">
+<div><h2>Experience<span>.</span></h2><p class="sidecopy">In summer 2026, I combined a part-time remote internship with analytics and SAP training.</p></div>
+<div class="positions">
+<article><div class="row"><h3>DormData</h3><span>Jun – Aug 2026</span></div><h4>Tech Intern, Data Quality &amp; Management · Part-time, remote</h4>
+<p>I automated code validation and daily quality reports, then fixed deployment issues so the pipeline could run unattended.</p><a class="inline" href="dormdata.html">Read the case study ↗</a>
+</article>
+<article><div class="row"><h3>Systems Limited</h3><span>Jun – Jul 2026</span></div><h4>Data Analytics Intern</h4>
+<p>My training covered advanced SQL, ETL and ELT workflows in Databricks and SSIS, and dimensional modeling for reporting.</p>
+</article>
+<article><div class="row"><h3>TallyMarks Consulting</h3><span>Jul – Aug 2026</span></div><h4>SAP Trainee · HEC program</h4>
+<p>I completed four weeks of training in SAP fundamentals and introductory ABAP using SAP GUI and Eclipse ADT.</p>
+</article>
+</div></div></section>
+<section class="section bio" id="about"><div class="wrap about">
+<figure class="demo"><img loading="lazy" src="assets/drone.webp" width="1152" height="1536" alt="Muhammad Usman demonstrating a quadcopter prototype beside a laptop at FAST-NUCES"><figcaption>I led hardware integration for our team’s quadcopter prototype at FAST-NUCES.</figcaption></figure>
+<div><h2>About me<span>.</span></h2>
+<p>I grew up around my family’s hardware business in Dunyapur. One of the first Python programs I wrote, before I started university, tracked products, prices and stock levels.</p>
+<p>Today I’m studying Data Science at FAST-NUCES Islamabad. My summer internships helped me choose data engineering. I like figuring out where a manual process can go wrong and building checks that catch those problems early.</p>
+<dl><dt id="education">Education</dt><dd>BS Data Science · FAST-NUCES Islamabad<br>2025 – 2029 (expected)</dd><dt id="skills">Tools I use</dt><dd>Python, SQL, pandas, NumPy, Git, SQLite, Databricks and Azure</dd></dl>
+<details><summary>Training &amp; certifications <span data-icon="plus"></span></summary>
+<ul><li>Python Project for Data Engineering · IBM</li><li>Introduction to Data Engineering · IBM</li><li>Python for Data Science, AI &amp; Development · IBM</li><li>Microsoft Azure SQL · Microsoft</li><li>Code in Place · Stanford University</li></ul></details>
+</div></div></section>
+<section id="contact" class="section"><div class="wrap split"><div><h2>Get in touch<span>.</span></h2><p class="sidecopy">I’m open to remote internships and project work in data engineering and automation.</p>
+<div class="email"><a href="mailto:usman.akbar.isb@gmail.com">usman.akbar.isb@gmail.com</a><button id="copy" class="iconbtn" aria-label="Copy email address"><span data-icon="copy"></span></button></div><span id="feedback" role="status"></span></div>
+<form id="form"><div class="fields"><label>Your name<input name="person" autocomplete="name" maxlength="80" required></label><label>Your email<input name="email" type="email" autocomplete="email" maxlength="120" required></label></div><label>Message<textarea rows="4" name="note" placeholder="What are you working on?" maxlength="1200" required></textarea></label>
+<button class="primary btn" type="submit"><span data-icon="mail"></span>Create email draft</button>
+<button id="copydraft" type="button" class="inline">Copy message</button><p id="draft" role="status">Review the draft here before opening your email app.</p><div id="review" hidden><strong>To</strong><p>usman.akbar.isb@gmail.com</p><strong>Subject</strong><p id="subject"></p><pre id="message"></pre><a class="btn secondary" id="launch" target="_blank" rel="noopener">Open email app ↗</a><p>If the app doesn’t open, use Copy message and paste it into your email service.</p></div></form>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year">2026</span> Muhammad Usman</span><a href="https://www.linkedin.com/in/muhammad-usman-py/">LinkedIn</a><a href="https://github.com/muhammad-usman-py">GitHub</a><a href="#home">Back to top</a></div></footer>
+
+</body></html>

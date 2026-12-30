@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banking data pipeline | Muhammad Usman</title>
+<meta name="description" content="A check across 100 banks caught one ranking discrepancy in the source data. The pipeline preserves the original ranks and flags the row for review.">
+<meta name="theme-color" content="#071321">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="mu.svg" sizes="any">
+<link rel="apple-touch-icon" href="assets/mu-touch.png">
+<link rel="preload" href="assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem('usman-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+
+<meta name="author" content="Muhammad Usman">
+<link rel="canonical" href="https://usmandeve.me/banking.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://usmandeve.me/banking.html">
+<meta property="og:site_name" content="Muhammad Usman">
+<meta property="og:title" content="Banking data pipeline | Muhammad Usman">
+<meta property="og:description" content="A check across 100 banks caught one ranking discrepancy in the source data. The pipeline preserves the original ranks and flags the row for review.">
+<meta property="og:image" content="https://usmandeve.me/assets/usman-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muhammad Usman’s mint and white MU monogram on navy">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Banking data pipeline | Muhammad Usman">
+<meta name="twitter:description" content="A check across 100 banks caught one ranking discrepancy in the source data. The pipeline preserves the original ranks and flags the row for review.">
+<meta name="twitter:image" content="https://usmandeve.me/assets/usman-social.png">
+<meta name="twitter:image:alt" content="Muhammad Usman’s mint and white MU monogram on navy">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://usmandeve.me/banking.html","name":"Banking data pipeline | Muhammad Usman","description":"A check across 100 banks caught one ranking discrepancy in the source data. The pipeline preserves the original ranks and flags the row for review.","author":{"@type":"Person","@id":"https://usmandeve.me/#usman","name":"Muhammad Usman","url":"https://usmandeve.me/","sameAs":["https://github.com/muhammad-usman-py","https://www.linkedin.com/in/muhammad-usman-py/"]}}</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="e55a5fb0-a356-4717-ba5d-1d617b0f2d0b"></script>
+</head>
+<body class="study">
+<header><div class="wrap nav"><a href="/" class="brand" aria-label="Muhammad Usman home"><img class="mu-dark" src="mark.svg" width="108" height="100" alt=""><img class="mu-light" src="mark-light.svg" width="108" height="100" alt=""></a><a href="/#projects" class="textlink">← All projects</a></div></header>
+<main><div class="category">IBM coursework · Portfolio extension</div><h1>Banking data pipeline<span>.</span></h1><p class="summary">A check across 100 banks caught one ranking discrepancy in the source data. The pipeline preserves the original ranks and flags the row for review.</p>
+<div class="diagram bank" role="img" aria-label="Source ranks 95 to 98, with rank 97 flagged because its assets of 313.47 billion USD exceed rank 96 at 312.67 billion."><div aria-hidden="true"><table><thead><tr><th>Rank</th><th>Bank</th><th>USD bn</th></tr></thead><tbody><tr><td>95</td><td>Qatar National Bank</td><td>323.56</td></tr><tr><td>96</td><td>National Bank of Canada</td><td>312.67</td></tr><tr class="flag"><td>97</td><td>Macquarie Group</td><td>↑ 313.47</td></tr><tr><td>98</td><td>Nationwide Building Society</td><td>311.93</td></tr></tbody></table></div></div>
+<h2>What the table measures</h2><p>The IBM coursework introduced web extraction and loading data into CSV and SQLite. The saved table contains 2022 total assets for 100 banks. Its column headings matter because market capitalization measures something different.</p>
+<h2>One ranking needs review</h2><p>Macquarie Group appears at rank 97 with $313.47 billion in assets. That’s $0.80 billion more than the bank at rank 96. The pipeline flags this reversal and keeps the source order intact.</p>
+<h2>What the extension adds</h2><p>The downloadable Python version replays the saved CSV and converts USD amounts into GBP, EUR and INR using fixed course rates. It checks column names, ranks, duplicate banks, amounts and rates before replacing the previous output.</p>
+<p>All eight automated tests passed, including a repeat load and a failed validation that preserved the last valid output. The package includes an optional daily cron schedule. It runs on a local snapshot and does not fetch live rates.</p>
+<h2>Reproduce the result</h2>
+<p>These queries run against the SQLite database created by the extension. Each amount is in billions.</p>
+<details open><summary>Count rows and warnings</summary><pre><code>SELECT COUNT(*) AS records,
+       SUM(rank_alert) AS alerts
+FROM banks;</code></pre><p>100 records · 1 alert</p></details>
+<details><summary>Find the three largest banks in GBP</summary><pre><code>SELECT bank, gbp_bn FROM banks
+ORDER BY gbp_bn DESC LIMIT 3;</code></pre><table><thead><tr><th>Bank</th><th>GBP bn</th></tr></thead><tbody><tr><td>Industrial and Commercial Bank of China Limited</td><td>4,594.29</td></tr><tr><td>China Construction Bank</td><td>4,013.45</td></tr><tr><td>Agricultural Bank of China</td><td>3,935.22</td></tr></tbody></table></details>
+<p class="note">I used AI assistance for this portfolio extension. The original course repository and the tested download are separate versions.</p>
+<div class="files"><a class="btn primary" href="assets/bank-validation.zip" download>Download code and tests</a><a class="btn secondary" href="assets/bank-assets.csv" download>Get the CSV</a></div><a class="inline source" href="https://github.com/muhammad-usman-py/webscrapping-etl-pipeline" target="_blank" rel="noopener">Original IBM course project on GitHub ↗</a>
+<div class="end"><a href="/#projects">← All projects</a><a href="/#contact">Get in touch ↗</a></div></main></body></html>
